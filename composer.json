@@ -1,0 +1,48 @@
+{
+    "name": "sghimire/mobile-biometric",
+    "version": "1.0.0",
+    "description": "Self-contained native biometric authentication (Face ID / Touch ID / Android BiometricPrompt) for NativePHP Mobile — own facade, fluent API, events, and JS bindings, with no dependency on the paid nativephp/mobile-biometrics plugin.",
+    "type": "nativephp-plugin",
+    "keywords": ["nativephp", "biometrics", "face-id", "touch-id", "fingerprint", "laravel", "mobile"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sandip Ghimire",
+            "email": "sandip.ghimire@mavorion.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "nativephp/mobile": "^3.0"
+    },
+    "suggest": {
+        "livewire/livewire": "Required only if you use the #[OnNative] attribute to bind Completed events directly to component methods."
+    },
+    "autoload": {
+        "psr-4": {
+            "Sandip\\Biometric\\Native\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sandip\\Biometric\\Native\\BiometricsServiceProvider"
+            ]
+        },
+        "nativephp": {
+            "manifest": "nativephp.json"
+        }
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.0",
+        "laravel/pint": "^1.29"
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}

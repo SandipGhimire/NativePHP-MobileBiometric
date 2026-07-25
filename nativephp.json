@@ -1,0 +1,74 @@
+{
+    "name": "sghimire/mobile-biometric",
+    "version": "1.0.0",
+    "description": "On-device Face ID / Touch ID / fingerprint authentication (AndroidX Biometric + LocalAuthentication), free alternative to the paid nativephp/mobile-biometrics plugin. Ships its own facade, fluent prompt builder, Completed event, and JS bindings.",
+    "namespace": "Biometric",
+    "keywords": ["biometrics", "face-id", "touch-id", "fingerprint", "auth", "security"],
+    "category": "security",
+    "license": "MIT",
+    "pricing": {
+        "type": "free"
+    },
+    "author": {
+        "name": "Sandip Ghimire",
+        "email": "sandip.ghimire@mavorion.com",
+        "url": ""
+    },
+    "homepage": "",
+    "repository": "",
+    "funding": [],
+    "platforms": [
+        "android",
+        "ios"
+    ],
+    "icon": "resources/icon.png",
+    "screenshots": [],
+    "bridge_functions": [
+        {
+            "name": "Biometrics.Prompt",
+            "android": "com.sandip.plugins.biometric.BiometricFunctions.Prompt",
+            "ios": "BiometricFunctions.Prompt",
+            "description": "Show the device biometric prompt (Face ID / Touch ID / fingerprint). Returns immediately once the prompt is shown; the outcome arrives asynchronously via the Biometric Completed event."
+        }
+    ],
+    "android": {
+        "min_version": 23,
+        "permissions": [
+            "android.permission.USE_BIOMETRIC"
+        ],
+        "repositories": [],
+        "dependencies": {
+            "implementation": [
+                "androidx.biometric:biometric:1.1.0"
+            ]
+        },
+        "activities": [],
+        "services": [],
+        "receivers": [],
+        "providers": []
+    },
+    "ios": {
+        "min_version": "15.0",
+        "permissions": [],
+        "info_plist": {
+            "NSFaceIDUsageDescription": "Used to verify your identity with Face ID."
+        },
+        "repositories": [],
+        "dependencies": {
+            "swift_packages": [],
+            "pods": []
+        }
+    },
+    "assets": {
+        "android": [],
+        "ios": []
+    },
+    "secrets": [],
+    "events": [
+        "Sandip\\Biometric\\Native\\Events\\Biometric\\Completed"
+    ],
+    "service_provider": "Sandip\\Biometric\\Native\\BiometricsServiceProvider",
+    "hooks": {
+        "copy_assets": "nativephp:mobile-biometric:copy-assets"
+    }
+}
