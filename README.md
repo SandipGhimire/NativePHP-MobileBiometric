@@ -13,6 +13,10 @@ This package is a **free, self-contained alternative** to the paid `nativephp/mo
 - A ready-made `biometric.verified` route middleware for gating routes behind a successful unlock.
 - Works from PHP (Blade/Livewire) and from JavaScript (Vue, React, Inertia, or plain JS).
 
+## Example App
+
+[Authenticator](https://github.com/SandipGhimire/Authenticator) is a full example app built using this plugin
+
 ## Requirements
 
 - PHP ^8.2
